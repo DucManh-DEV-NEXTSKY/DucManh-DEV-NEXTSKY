@@ -4,7 +4,7 @@
 
 **Shopify Theme Developer · Product analysis · E-commerce UX/UI**
 
-I develop commercial Shopify themes at **NextSky** (since August 2024). Alongside implementation, I study how merchants set up their stores, propose improvements, write acceptance criteria, and take part in QA and releases. I am growing toward **Product BA → PO** while keeping my technical work hands-on.
+I develop and release commercial Shopify themes at **NextSky**, where I have worked since August 2024. My work spans Liquid and JavaScript implementation, merchant-store research, product improvement proposals, acceptance criteria and QA against Shopify requirements. Outside NextSky, I have delivered WooCommerce storefronts and mapped business workflows for an agency CRM project; I use AI to support research, prototyping, development and quality review.
 
 Hanoi, Vietnam · [Email](mailto:manhtd.work@gmail.com) · [LinkedIn](https://linkedin.com/in/ducmanh02/) · [Facebook](https://www.facebook.com/ducmanh1352) · [CV for Product BA (PDF)](https://github.com/DucManh-DEV-NEXTSKY/manh-career/blob/main/applications/avada-middle-ba/TranDucManh_BusinessAnalyst_Avada_CV_VI.pdf)
 
