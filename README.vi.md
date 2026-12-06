@@ -6,7 +6,7 @@
 
 Tôi là lập trình viên theme Shopify tại **NextSky** từ tháng 08/2024, tham gia phát triển và phát hành các theme thương mại. Công việc của tôi trải từ xây dựng giao diện, tính năng bằng Liquid và JavaScript đến khảo sát cửa hàng, phân tích nhu cầu merchant, đề xuất cải tiến, viết tiêu chí nghiệm thu và QA theo yêu cầu của Shopify. Ngoài công việc tại NextSky, tôi đã triển khai website thương mại điện tử bằng WooCommerce và phân tích quy trình nghiệp vụ cho dự án CRM của agency; tôi sử dụng AI để hỗ trợ nghiên cứu, dựng bản mẫu, lập trình và rà soát chất lượng.
 
-Hà Nội · [Email](mailto:manhtd.work@gmail.com) · [LinkedIn](https://linkedin.com/in/ducmanh02/) · [Facebook](https://www.facebook.com/ducmanh1352) · [CV ứng tuyển Product BA (PDF)](https://github.com/DucManh-DEV-NEXTSKY/manh-career/blob/main/applications/avada-middle-ba/TranDucManh_BusinessAnalyst_Avada_CV_VI.pdf)
+Hà Nội · [Email](mailto:manhtd.work@gmail.com) · [LinkedIn](https://linkedin.com/in/ducmanh02/) · [Facebook](https://www.facebook.com/ducmanh1352)
 
 [English](README.md) · Tiếng Việt
 
